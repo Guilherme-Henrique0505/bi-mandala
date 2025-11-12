@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Dashboard - Mandala Mockup"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5a39fe7d-658c-4741-ba9d-97de0ab0687e"
+  }
+}

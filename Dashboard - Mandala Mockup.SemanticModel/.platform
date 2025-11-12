@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Dashboard - Mandala Mockup"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b04bb61e-ea9a-4698-b984-f36e423013da"
+  }
+}
