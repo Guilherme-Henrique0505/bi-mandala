@@ -1,6 +1,6 @@
 # Projeto Mandala: Visualização Avançada e UX Design
 
-Este projeto de Business Intelligence foca na excelência visual e na experiência do usuário (UX), utilizando o Power BI como plataforma principal. O objetivo foi superar as limitações nativas da ferramenta para entregar um produto analítico que alia alta performance técnica a uma identidade visual sofisticada.
+Este projeto de Business Intelligence foca na excelência visual e na experiência do usuário, utilizando o Power BI como plataforma principal. O objetivo foi superar as limitações nativas da ferramenta para entregar um produto analítico que alia alta performance técnica a uma identidade visual sofisticada.
 
 ## Diferencial em UX e Design
 
@@ -17,7 +17,6 @@ Seguindo o padrão de desenvolvimento profissional, o projeto utiliza uma arquit
 
 * **Formato PBIP e TMDL:** O relatório é gerenciado no formato de projeto do Power BI, permitindo que a definição visual e o modelo de dados sejam editáveis e comparáveis via texto.
 * **Controle de Versão via Git:** Utilização do GitHub para rastreamento de alterações, garantindo a integridade do código e a transparência em cada etapa da refatoração.
-* **Metodologia de Commit:** Adoção de Conventional Commits para documentar as evoluções de design e correções técnicas de forma organizada e profissional.
 
 ## Estrutura do Repositório
 
